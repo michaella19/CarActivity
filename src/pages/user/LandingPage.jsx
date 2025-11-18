@@ -7,8 +7,8 @@ const LandingPage = () => {
     <div className="page">
       <Navbar />
       <div className="hero">
-        <h1>Choose your ride and hit the road 🚗💨</h1>
-        <p>Rent or buy cars easily with a few clicks.</p>
+        <h1>Find Your Perfect Car Today</h1>
+        <p>Rent or buy premium vehicles with confidence. Browse our collection and get on the road.</p>
         <Link to="/listing" className="btn-primary">
           Explore Cars
         </Link>

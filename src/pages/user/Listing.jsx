@@ -9,7 +9,7 @@ const cars = [
     type: "Sedan",
     buyPrice: 1200000,
     rentPrice: 3000,
-    image: "https://images.unsplash.com/photo-1610768207795-72169abdf0d4?w=1000&q=80",
+    image: "/car1.svg",
   },
   {
     id: 2,
@@ -17,7 +17,7 @@ const cars = [
     type: "Sports",
     buyPrice: 4800000,
     rentPrice: 8000,
-    image: "https://images.unsplash.com/photo-1667551181687-e3eb9babf037?w=1000&q=80",
+    image: "/car2.svg",
   },
   {
     id: 3,
@@ -25,7 +25,7 @@ const cars = [
     type: "SUV",
     buyPrice: 2200000,
     rentPrice: 5000,
-    image: "https://images.unsplash.com/photo-1670054953044-2605dbd0d747?w=1000&q=80",
+    image: "/car3.svg",
   },
   {
     id: 4,
@@ -33,7 +33,7 @@ const cars = [
     type: "Sports",
     buyPrice: 5500000,
     rentPrice: 9000,
-    image: "https://images.unsplash.com/photo-1690235709293-6de0ba349eab?w=1000&q=80",
+    image: "/car4.svg",
   },
 ];
 

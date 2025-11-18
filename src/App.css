@@ -1,7 +1,7 @@
 /* Navbar */
 .navbar {
   background-color: #ffffff;
-  border-bottom: 2px solid #d1fae5;
+  border-bottom: 2px solid #000000;
   padding: 1rem 3rem;
   display: flex;
   justify-content: space-between;
@@ -21,7 +21,7 @@
 
 /* Logo */
 .logo {
-  color: #047857;
+  color: #000000;
   font-size: 1.75rem;
   font-weight: 800;
   letter-spacing: 1px;
@@ -30,13 +30,13 @@
 }
 
 .logo:hover {
-  color: #065f46;
+  color: #333333;
 }
 
 /* Navigation links */
 .nav-links a {
   margin: 0 1.25rem;
-  color: #065f46;
+  color: #000000;
   text-decoration: none;
   font-weight: 600;
   padding: 0.5rem 1rem;
@@ -45,13 +45,13 @@
 }
 
 .nav-links a:hover {
-  background-color: #10b981;
+  background-color: #000000;
   color: #fff;
   transform: translateY(-2px);
 }
 
 .nav-links a.active {
-  background-color: #059669;
+  background-color: #000000;
   color: #fff;
   font-weight: 700;
 }
@@ -82,7 +82,7 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background: linear-gradient(135deg, #d1fae5, #10b981);
+  background: linear-gradient(135deg, #ffffff, #f5f5f5);
   background-size: 200% 200%;
   animation: bgShift 15s ease infinite;
 }
@@ -97,13 +97,13 @@
 
 .hero h1 {
   font-size: 2.5rem;
-  color: #064e3b;
+  color: #000000;
   opacity: 0;
   animation: slideIn 1s ease 0.2s forwards;
 }
 
 .hero p {
-  color: #4b5563;
+  color: #333333;
   margin: 1rem 0 2rem;
   opacity: 0;
   animation: fadeIn 1s ease 0.5s forwards;
@@ -111,7 +111,7 @@
 
 /* Hero button */
 .btn-primary {
-  background-color: #10b981;
+  background-color: #000000;
   color: #fff;
   border: none;
   padding: 0.7rem 1.5rem;
@@ -125,7 +125,7 @@
 }
 
 .btn-primary:hover {
-  background-color: #059669;
+  background-color: #333333;
   transform: translateY(-2px);
 }
 
@@ -182,12 +182,12 @@
 }
 
 .listing-header h2 {
-  color: #064e3b;
+  color: #000000;
 }
 
 .listing-header select {
   padding: 0.5rem;
-  border: 1px solid #0c6939;
+  border: 1px solid #000000;
   border-radius: 8px;
 }
 
@@ -221,23 +221,23 @@
 
 .card-body h3 {
   margin: 0;
-  color: #064e3b;
+  color: #000000;
 }
 
 .card-body .type {
-  color: #059669;
+  color: #333333;
   font-size: 0.9rem;
 }
 
 .card-body .price {
-  color: #4b5563;
+  color: #555555;
   margin: 0.5rem 0 1rem;
 }
 
 .order-title {
   text-align: center;
   font-size: 2rem;
-  color: #065f46;
+  color: #000000;
   margin-bottom: 2rem;
 }
 
@@ -258,8 +258,8 @@
 }
 
 .order-table th {
-  background-color: #d1fae5;
-  color: #065f46;
+  background-color: #000000;
+  color: #ffffff;
 }
 
 .btn-small {
@@ -273,19 +273,19 @@
 }
 
 .btn-small.green {
-  background-color: #10b981;
+  background-color: #000000;
 }
 
 .btn-small.green:hover {
-  background-color: #059669;
+  background-color: #333333;
 }
 
 .btn-small.red {
-  background-color: #ef4444;
+  background-color: #666666;
 }
 
 .btn-small.red:hover {
-  background-color: #dc2626;
+  background-color: #999999;
 }
 
 .no-orders {
